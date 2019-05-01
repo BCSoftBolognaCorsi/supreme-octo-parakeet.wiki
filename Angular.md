@@ -17,9 +17,8 @@ Lezione 1 - Introduzione ad Angular
 * Struttura di un progetto Angular
 * Component, View, Module
 
-
 Lezione 2 - Introduzione a Typescript
 
-Lezione 3 - Direttive ngIf, ngFor, ngContainer
+Lezione 3 - Direttive ngIf, ngFor, ngSwitch, ngContainer
 
 Lezione 4 - Routing

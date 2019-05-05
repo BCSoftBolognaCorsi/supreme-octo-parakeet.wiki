@@ -60,8 +60,26 @@ Attraverso i metadati definiti dal @Component decorator è associato ad un templ
 **Template**:
 Contiene la logica di markup necessaria a presentare i dati all’utente
 
+**Service**:
+In Angular un servizio (Service) è una classe che può essere iniettata all’interno di un Component per fornire funzionalità specifiche solitamente indipendenti dalla logica di visualizzazione (es: recupero dati da ws rest)
+
+Un servizio è una qualsiasi classe decorata con il decorator @Injectable.
+* Un componente può utilizzare un servizio definendolo come dipendenza all’interno del suo costruttore 
+* Durante il processo di bootstrap, Angular crea un Injector per iniettare i servizi all’interno dei componenti
+
 **Decorator**:
 Angular utilizza i decoratori per “annotare” una classe, un metodo o delle property e aggiungere metadati e features aggiuntive a run-time.
+
+**Data Binding**:
+Meccanismo utilizzato da angular per sincronizzare i dati presenti nei componenti con il DOM dei template
+binding del markup:
+* Interpolation: Inserisce nel codice HTML la stringa valutata in un espressione
+* Property binding: Setta la proprietà di un view element (DOM o Component) sulla base di un espressione
+* Event binding: Permette ad un componente di rispondere ad un evento del DOM
+
+**Observables**:
+Un altro pattern molto importante utilizzato da Angular è chiamato “Observer” ed è utilizzato per passare messaggi tra due entità, chiamate rispettivamente publisher e subscriber.Sono fondamentali per permettere la gestione asincrona dei dati risolvendo il problema in modo dichiarativo
+
 
 **Creazione del primo progetto: HelloAngular**
 

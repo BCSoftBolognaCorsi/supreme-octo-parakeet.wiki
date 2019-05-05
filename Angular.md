@@ -4,6 +4,7 @@ Prerequisiti
 
 * Installazione node.js / npm
 * Installazione Angular Cli (https://cli.angular.io/) npm install -g @angular/cli
+* Installazione Typescript npm install -g typescript
 * Installazione editor (es: Visual Studio Code)
 * json server https://github.com/typicode/json-server
 * (Opzionale) git bash
@@ -17,11 +18,10 @@ Lezione 1 - Introduzione ad Angular
 * Creazione del primo progetto: HelloAngular
 * Struttura di un progetto Angular
 
-Lezione 2 - Introduzione a Typescript
+Lezione 2 - Direttive ngIf, ngFor, ngSwitch, ngContainer
 
-Lezione 3 - Direttive ngIf, ngFor, ngSwitch, ngContainer
+Lezione 3 - Routing
 
-Lezione 4 - Routing
 
 ***
 
